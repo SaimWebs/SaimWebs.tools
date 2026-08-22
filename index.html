@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#06152f">
+<title>SaimWebs Everyday Toolkit</title>
+<meta name="description" content="Practical everyday tools made by SaimWebs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#top"><img src="logo.jpg" alt="SaimWebs logo"><span>SaimWebs</span><small>EVERYDAY TOOLKIT</small></a>
+  <nav><a href="#tools">Tools</a><a href="#favorites">Favorites</a><a href="#about">About</a></nav>
+  <div class="nav-right"><button id="accessBtn" class="theme" aria-label="Toggle easy reading mode" title="Easy reading mode">Aa</button><button id="themeBtn" class="theme" aria-label="Toggle light mode">☾</button><a class="buy" href="https://saimwebs.github.io/contact.html" target="_blank" rel="noopener">Buy a web ↗</a></div>
+</header>
+
+<main id="top">
+<section class="hero reveal">
+  <div>
+    <div class="badge"><i></i> PRACTICAL TOOLS • FREE TO USE</div>
+    <h1>Everyday problems,<br><span>one simple toolkit.</span></h1>
+    <p>Useful calculators, converters, planners, text helpers and organizers. No account. No clutter. Built to work on your phone and PC.</p>
+    <div class="actions"><a class="primary" href="#tools">Find a tool ↓</a><a class="secondary" href="https://saimwebs.github.io/contact.html" target="_blank" rel="noopener">You can also buy a web like this ↗</a></div>
+    <div class="quick"><span>⚡ Fast</span><span>📱 Responsive</span><span>🔒 Mostly local</span></div>
+  </div>
+  <div class="hero-logo"><div class="logo-ring"><img src="logo.jpg" alt="" aria-hidden="true"></div></div>
+</section>
+
+<section class="stats">
+  <div><b>36+</b><span>useful tools</span></div><div><b>0</b><span>accounts needed</span></div><div><b>PC + Mobile</b><span>built responsive</span></div>
+</section>
+
+<section class="audience reveal">
+  <div class="audience-head">
+    <div><label>BUILT FOR REAL PEOPLE</label><h2>Student mode + Easy Life mode</h2><p>Quick tools for school, studying, reading, organizing and everyday digital tasks.</p></div>
+  </div>
+  <div class="audience-grid">
+    <button class="audience-card" onclick="focusCategory('Students')"><span>🎓</span><b>For Students</b><small>Grades, GPA, study sessions, flashcards and assignment planning.</small><em>Explore student tools →</em></button>
+    <button class="audience-card" onclick="focusCategory('Easy Life')"><span>🧓</span><b>For Parents & Elders</b><small>Large text, read-aloud, voice notes, simple calculations and clear daily planning.</small><em>Explore easy-life tools →</em></button>
+  </div>
+</section>
+
+<section id="tools" class="tools">
+  <div class="heading reveal"><div><label>TOOLBOX</label><h2>What do you need?</h2><p>Search by task or browse the categories.</p></div><div class="search"><span>⌕</span><input id="search" type="search" placeholder="Search tools..." autocomplete="off"></div></div>
+  <div id="chips" class="chips"></div>
+  <div id="grid" class="grid"></div>
+  <div id="empty" class="empty" hidden>No matching tools. Try another search.</div>
+</section>
+
+<section id="favorites" class="favorites">
+  <div class="heading reveal"><div><label>SHORTCUTS</label><h2>Favorites</h2><p>Star the tools you use most.</p></div></div>
+  <div id="favGrid" class="grid"></div>
+</section>
+
+<section id="about" class="about reveal">
+  <img src="logo.jpg" alt="SaimWebs">
+  <div><label>MADE BY SAIMWEBS</label><h2>Useful first. Fancy second.</h2><p>This toolkit focuses on things people actually need: money calculations, dates, measurements, writing, planning, study/work organization and everyday conversions.</p><a class="primary" href="https://saimwebs.github.io/contact.html" target="_blank" rel="noopener">Build a website like this ↗</a></div>
+</section>
+</main>
+
+<footer><span><b>SaimWebs</b> • WEB • DESIGN • GROW</span><a href="https://saimwebs.github.io/contact.html" target="_blank" rel="noopener">You can also buy a web like this ↗</a></footer>
+
+<div id="modal" class="modal"><div class="shade"></div><div class="modal-card"><button id="close" class="close">×</button><div id="modalBody"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
